@@ -88,7 +88,7 @@ export function TeamSidebar({
               ))}
               {team.length === 0 && (
                 <div className="text-center text-muted-foreground py-10">
-                  <p>Select candidates to build your team.</p>
+                  <div>Select candidates to build your team.</div>
                 </div>
               )}
             </div>
