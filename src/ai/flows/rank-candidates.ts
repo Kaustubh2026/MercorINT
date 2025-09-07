@@ -17,7 +17,7 @@ const CandidateSchema = z.object({
   location: z.string().describe('Candidate location'),
   submitted_at: z.string().describe('Date and time of submission'),
   work_availability: z.array(z.string()).describe('Work availability (full-time, part-time)'),
-  annual_salary_expectation: z.object({ 'full-time': z.string().optional() }).optional().describe('Annual salary expectation'),
+  annual_salary_expectation: z.object({ 'full-time': z.string().optional(), 'part-time': z.string().optional() }).optional().describe('Annual salary expectation'),
   work_experiences: z.array(z.object({
     company: z.string(),
     roleName: z.string()

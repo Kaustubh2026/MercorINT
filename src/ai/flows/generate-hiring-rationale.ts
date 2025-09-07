@@ -20,7 +20,7 @@ const GenerateHiringRationaleInputSchema = z.object({
       location: z.string(),
       submitted_at: z.string(),
       work_availability: z.array(z.string()),
-      annual_salary_expectation: z.object({ 'full-time': z.string().optional() }).optional(),
+      annual_salary_expectation: z.object({ 'full-time': z.string().optional(), 'part-time': z.string().optional() }).optional(),
       work_experiences: z.array(
         z.object({
           company: z.string(),
