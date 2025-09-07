@@ -1,0 +1,296 @@
+[
+  {
+    "name": "Clever Monkey",
+    "email": "clever-monkey@example.com",
+    "phone": "5582981474204",
+    "location": "Maceió, Brazil",
+    "submitted_at": "2025-01-28 09:02:16.000000",
+    "work_availability": ["full-time", "part-time"],
+    "annual_salary_expectation": { "full-time": "$117548" },
+    "work_experiences": [
+      { "company": "StarLab Digital Ventures", "roleName": "Full Stack Developer" },
+      { "company": "OrbitalLife", "roleName": "Project Manager" }
+    ],
+    "education": {
+      "highest_level": "Bachelor's Degree",
+      "degrees": [
+        { "degree": "Bachelor's Degree", "subject": "Computer Science", "school": "International Institutions", "gpa": "GPA 3.0-3.4", "startDate": "2023", "endDate": "2027", "originalSchool": "Faculdade Descomplica", "isTop50": false },
+        { "degree": "Bachelor's Degree", "subject": "Law", "school": "International Institutions", "gpa": "GPA 3.0-3.4", "startDate": "2015", "endDate": "2023", "originalSchool": "Federal University of Alagoas", "isTop50": false }
+      ]
+    },
+    "skills": ["Data Analysis", "Docker", "Microservices", "Python", "React"]
+  },
+  {
+    "name": "Alex Chen",
+    "email": "alex.chen@example.com",
+    "phone": "14155550101",
+    "location": "San Francisco, USA",
+    "submitted_at": "2025-02-15 14:30:00.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$150000" },
+    "work_experiences": [
+      { "company": "Innovate Inc.", "roleName": "Senior Software Engineer" },
+      { "company": "Tech Solutions LLC", "roleName": "Software Engineer" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        { "degree": "Master's Degree", "subject": "Computer Science", "school": "Stanford University", "gpa": "GPA 3.8", "startDate": "2018", "endDate": "2020", "originalSchool": "Stanford University", "isTop50": true }
+      ]
+    },
+    "skills": ["Machine Learning", "Python", "TensorFlow", "AWS", "System Design"]
+  },
+  {
+    "name": "Priya Patel",
+    "email": "priya.patel@example.com",
+    "phone": "442079460958",
+    "location": "London, UK",
+    "submitted_at": "2025-02-18 10:05:00.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$135000" },
+    "work_experiences": [
+      { "company": "QuantumLeap", "roleName": "Lead Frontend Developer" },
+      { "company": "Fintech Global", "roleName": "UI/UX Designer" }
+    ],
+    "education": {
+      "highest_level": "Bachelor's Degree",
+      "degrees": [
+        { "degree": "Bachelor's Degree", "subject": "Interaction Design", "school": "University of the Arts London", "gpa": "First Class Honours", "startDate": "2013", "endDate": "2016", "originalSchool": "University of the Arts London", "isTop50": false }
+      ]
+    },
+    "skills": ["React", "TypeScript", "Next.js", "Figma", "User Experience"]
+  },
+  {
+    "name": "Kenji Tanaka",
+    "email": "kenji.tanaka@example.com",
+    "phone": "81355558888",
+    "location": "Tokyo, Japan",
+    "submitted_at": "2025-02-20 18:00:00.000000",
+    "work_availability": ["full-time", "contract"],
+    "annual_salary_expectation": { "full-time": "$120000" },
+    "work_experiences": [
+      { "company": "Cyberdyne Systems", "roleName": "DevOps Engineer" },
+      { "company": "Global Tech Japan", "roleName": "Systems Administrator" }
+    ],
+    "education": {
+      "highest_level": "Bachelor's Degree",
+      "degrees": [
+        { "degree": "Bachelor's Degree", "subject": "Information Technology", "school": "Waseda University", "gpa": "N/A", "startDate": "2014", "endDate": "2018", "originalSchool": "Waseda University", "isTop50": true }
+      ]
+    },
+    "skills": ["Kubernetes", "Docker", "CI/CD", "Terraform", "Go"]
+  },
+  {
+    "name": "Maria Garcia",
+    "email": "maria.garcia@example.com",
+    "phone": "34915555432",
+    "location": "Madrid, Spain",
+    "submitted_at": "2025-02-21 11:45:00.000000",
+    "work_availability": ["part-time"],
+    "annual_salary_expectation": { "part-time": "$70000" },
+    "work_experiences": [
+      { "company": "Data Insights Co.", "roleName": "Data Scientist" }
+    ],
+    "education": {
+      "highest_level": "PhD",
+      "degrees": [
+        { "degree": "PhD", "subject": "Statistics", "school": "Universidad Politécnica de Madrid", "gpa": "Excellent", "startDate": "2018", "endDate": "2022", "originalSchool": "Universidad Politécnica de Madrid", "isTop50": false }
+      ]
+    },
+    "skills": ["Python", "R", "SQL", "Scikit-learn", "Tableau"]
+  },
+  {
+    "name": "David Miller",
+    "email": "david.miller@example.com",
+    "phone": "16475551234",
+    "location": "Toronto, Canada",
+    "submitted_at": "2025-02-22 09:00:00.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$95000" },
+    "work_experiences": [
+      { "company": "Maple Leaf Software", "roleName": "Junior Full Stack Developer" }
+    ],
+    "education": {
+      "highest_level": "College Diploma",
+      "degrees": [
+        { "degree": "Diploma", "subject": "Computer Programming", "school": "Seneca College", "gpa": "3.9", "startDate": "2021", "endDate": "2023", "originalSchool": "Seneca College", "isTop50": false }
+      ]
+    },
+    "skills": ["JavaScript", "Node.js", "Express", "MongoDB", "Vue.js"]
+  },
+  {
+    "name": "Fatima Al-Sayed",
+    "email": "fatima.alsayed@example.com",
+    "phone": "971505559876",
+    "location": "Dubai, UAE",
+    "submitted_at": "2025-02-24 16:20:00.000000",
+    "work_availability": ["full-time", "remote"],
+    "annual_salary_expectation": { "full-time": "$140000" },
+    "work_experiences": [
+      { "company": "Future Forward", "roleName": "Product Manager" },
+      { "company": "Desert Digital", "roleName": "Business Analyst" }
+    ],
+    "education": {
+      "highest_level": "MBA",
+      "degrees": [
+        { "degree": "MBA", "subject": "Business Administration", "school": "INSEAD", "gpa": "N/A", "startDate": "2019", "endDate": "2020", "originalSchool": "INSEAD", "isTop50": true }
+      ]
+    },
+    "skills": ["Product Strategy", "Agile Methodologies", "Market Research", "JIRA", "Roadmapping"]
+  },
+  {
+    "name": "Chinedu Okoro",
+    "email": "chinedu.okoro@example.com",
+    "phone": "2348025554321",
+    "location": "Lagos, Nigeria",
+    "submitted_at": "2025-02-25 12:00:00.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$85000" },
+    "work_experiences": [
+      { "company": "Africa Fintech", "roleName": "Mobile Developer (Android)" }
+    ],
+    "education": {
+      "highest_level": "Bachelor's Degree",
+      "degrees": [
+        { "degree": "Bachelor's Degree", "subject": "Computer Engineering", "school": "University of Lagos", "gpa": "Second Class Upper", "startDate": "2015", "endDate": "2019", "originalSchool": "University of Lagos", "isTop50": false }
+      ]
+    },
+    "skills": ["Kotlin", "Java", "Android SDK", "Firebase", "REST APIs"]
+  },
+  {
+    "name": "Sofia Rossi",
+    "email": "sofia.rossi@example.com",
+    "phone": "390255558765",
+    "location": "Milan, Italy",
+    "submitted_at": "2025-02-26 15:15:00.000000",
+    "work_availability": ["contract"],
+    "annual_salary_expectation": {},
+    "work_experiences": [
+      { "company": "Milano Moda", "roleName": "Freelance Web Designer" }
+    ],
+    "education": {
+      "highest_level": "Diploma",
+      "degrees": [
+        { "degree": "Diploma", "subject": "Graphic Design", "school": "Istituto Europeo di Design", "gpa": "110/110", "startDate": "2017", "endDate": "2020", "originalSchool": "Istituto Europeo di Design", "isTop50": false }
+      ]
+    },
+    "skills": ["Adobe Creative Suite", "HTML", "CSS", "WordPress", "UI/UX"]
+  },
+  {
+    "name": "Liam Murphy",
+    "email": "liam.murphy@example.com",
+    "phone": "353875551122",
+    "location": "Dublin, Ireland",
+    "submitted_at": "2025-02-27 11:30:00.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$165000" },
+    "work_experiences": [
+      { "company": "CloudScape", "roleName": "Principal Engineer" },
+      { "company": "TechGiant EU", "roleName": "Senior Staff Engineer" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        { "degree": "Master's Degree", "subject": "Software Engineering", "school": "Trinity College Dublin", "gpa": "Distinction", "startDate": "2010", "endDate": "2011", "originalSchool": "Trinity College Dublin", "isTop50": true }
+      ]
+    },
+    "skills": ["Distributed Systems", "Java", "Kafka", "Scalability", "Architecture"]
+  },
+  {
+    "name": "Isabelle Dubois",
+    "email": "isabelle.dubois@example.com",
+    "phone": "33655554433",
+    "location": "Paris, France",
+    "submitted_at": "2025-03-01 10:00:00.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$110000" },
+    "work_experiences": [
+      { "company": "LeMonde Tech", "roleName": "Software QA Engineer" }
+    ],
+    "education": {
+      "highest_level": "Master's Degree",
+      "degrees": [
+        { "degree": "Master's Degree", "subject": "Computer Science", "school": "Sorbonne University", "gpa": "Mention Bien", "startDate": "2016", "endDate": "2018", "originalSchool": "Sorbonne University", "isTop50": true }
+      ]
+    },
+    "skills": ["Selenium", "Cypress", "JavaScript", "Test Automation", "JIRA"]
+  },
+  {
+    "name": "Olivia Kim",
+    "email": "olivia.kim@example.com",
+    "phone": "821055558765",
+    "location": "Seoul, South Korea",
+    "submitted_at": "2025-03-02 14:00:00.000000",
+    "work_availability": ["full-time"],
+    "annual_salary_expectation": { "full-time": "$125000" },
+    "work_experiences": [
+        { "company": "Samsung Electronics", "roleName": "Research Scientist" },
+        { "company": "SK Hynix", "roleName": "Hardware Engineer" }
+    ],
+    "education": {
+        "highest_level": "PhD",
+        "degrees": [
+            { "degree": "PhD", "subject": "Electrical Engineering", "school": "KAIST", "gpa": "4.1/4.3", "startDate": "2017", "endDate": "2021", "originalSchool": "KAIST", "isTop50": true }
+        ]
+    },
+    "skills": ["Semiconductors", "VLSI Design", "Verilog", "Machine Learning", "C++"]
+  },
+  {
+      "name": "Carlos Silva",
+      "email": "carlos.silva@example.com",
+      "phone": "5511999998888",
+      "location": "São Paulo, Brazil",
+      "submitted_at": "2025-03-03 16:45:00.000000",
+      "work_availability": ["full-time"],
+      "annual_salary_expectation": { "full-time": "$105000" },
+      "work_experiences": [
+          { "company": "Nubank", "roleName": "Backend Engineer" },
+          { "company": "PagSeguro", "roleName": "Software Developer" }
+      ],
+      "education": {
+          "highest_level": "Bachelor's Degree",
+          "degrees": [
+              { "degree": "Bachelor's Degree", "subject": "Computer Science", "school": "University of São Paulo", "gpa": "8.5/10", "startDate": "2014", "endDate": "2018", "originalSchool": "University of São Paulo", "isTop50": true }
+          ]
+      },
+      "skills": ["Java", "Spring Boot", "PostgreSQL", "AWS", "Microservices"]
+  },
+  {
+      "name": "Emily White",
+      "email": "emily.white@example.com",
+      "phone": "61491570110",
+      "location": "Sydney, Australia",
+      "submitted_at": "2025-03-04 09:30:00.000000",
+      "work_availability": ["part-time", "remote"],
+      "annual_salary_expectation": { "part-time": "$60000" },
+      "work_experiences": [
+          { "company": "Canva", "roleName": "Marketing Manager" }
+      ],
+      "education": {
+          "highest_level": "Bachelor's Degree",
+          "degrees": [
+              { "degree": "Bachelor's Degree", "subject": "Marketing", "school": "University of New South Wales", "gpa": "Distinction", "startDate": "2015", "endDate": "2018", "originalSchool": "University of New South Wales", "isTop50": true }
+          ]
+      },
+      "skills": ["Digital Marketing", "SEO", "Content Strategy", "Google Analytics", "Social Media"]
+  },
+  {
+      "name": "Mohammed Omar",
+      "email": "mohammed.omar@example.com",
+      "phone": "201225555678",
+      "location": "Cairo, Egypt",
+      "submitted_at": "2025-03-05 11:00:00.000000",
+      "work_availability": ["full-time"],
+      "annual_salary_expectation": { "full-time": "$75000" },
+      "work_experiences": [
+          { "company": "Vodafone Egypt", "roleName": "Network Engineer" }
+      ],
+      "education": {
+          "highest_level": "Bachelor's Degree",
+          "degrees": [
+              { "degree": "Bachelor's Degree", "subject": "Telecommunication Engineering", "school": "Cairo University", "gpa": "Very Good", "startDate": "2013", "endDate": "2018", "originalSchool": "Cairo University", "isTop50": false }
+          ]
+      },
+      "skills": ["Cisco Networking", "TCP/IP", "BGP", "Network Security", "Python"]
+  }
+]
