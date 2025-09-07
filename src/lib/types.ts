@@ -1,13 +1,36 @@
-import type { Candidate as AiCandidate, RankCandidatesOutput } from '@/ai/flows/rank-candidates';
 
-// The AI flow has a comprehensive schema, we can reuse it.
-export type Candidate = Omit<AiCandidate, 'annual_salary_expectation' | 'education'> & { 
-  id: string,
-  annual_salary_expectation?: { 'full-time'?: string },
-  education: Omit<AiCandidate['education'], 'degrees'> & {
-    degrees: Array<Omit<AiCandidate['education']['degrees'][0], 'gpa'> & { gpa?: string }>
-  }
-};
+// This schema is based on the structure of your data in form-submissions.json
+export interface Candidate {
+  id: string;
+  name: string;
+  email: string;
+  phone: string;
+  location: string;
+  submitted_at: string;
+  work_availability: string[];
+  annual_salary_expectation?: {
+    'full-time'?: string;
+    'part-time'?: string;
+  };
+  work_experiences: Array<{
+    company: string;
+    roleName: string;
+  }>;
+  education: {
+    highest_level: string;
+    degrees: Array<{
+      degree: string;
+      subject: string;
+      school: string;
+      gpa?: string;
+      startDate: string;
+      endDate: string;
+      originalSchool: string;
+      isTop50: boolean;
+    }>;
+  };
+  skills: string[];
+}
 
 // The ranked candidate adds a ranking score.
-export type RankedCandidate = RankCandidatesOutput[0] & { id: string };
+export type RankedCandidate = Candidate & { rankingScore: number };

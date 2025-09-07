@@ -1,85 +1,35 @@
-'use server';
-/**
- * @fileOverview Ranks candidates based on their experience, skills, and education.
- *
- * - rankCandidates - A function that ranks candidates.
- * - RankCandidatesInput - The input type for the rankCandidates function.
- * - RankCandidatesOutput - The return type for the rankCandidates function.
- */
-
-import {ai} from '@/ai/genkit';
-import {z} from 'genkit';
-
-const CandidateSchema = z.object({
-  name: z.string().describe('Candidate name'),
-  email: z.string().email().describe('Candidate email'),
-  phone: z.string().describe('Candidate phone number'),
-  location: z.string().describe('Candidate location'),
-  submitted_at: z.string().describe('Date and time of submission'),
-  work_availability: z.array(z.string()).describe('Work availability (full-time, part-time)'),
-  annual_salary_expectation: z.object({ 'full-time': z.string().optional(), 'part-time': z.string().optional() }).optional().describe('Annual salary expectation'),
-  work_experiences: z.array(z.object({
-    company: z.string(),
-    roleName: z.string()
-  })).describe('List of work experiences'),
-  education: z.object({
-    highest_level: z.string(),
-    degrees: z.array(z.object({
-      degree: z.string(),
-      subject: z.string(),
-      school: z.string(),
-      gpa: z.string().optional(),
-      startDate: z.string(),
-      endDate: z.string(),
-      originalSchool: z.string(),
-      isTop50: z.boolean()
-    }))
-  }).describe('Education details'),
-  skills: z.array(z.string()).describe('List of skills')
-});
-
-export type Candidate = z.infer<typeof CandidateSchema>;
-
-const RankCandidatesInputSchema = z.array(CandidateSchema).describe('List of candidates to rank');
-export type RankCandidatesInput = z.infer<typeof RankCandidatesInputSchema>;
-
-const RankedCandidateSchema = CandidateSchema.extend({
-  rankingScore: z.number().describe('A score representing the ranking of the candidate')
-});
-
-const RankCandidatesOutputSchema = z.array(RankedCandidateSchema).describe('List of ranked candidates');
-export type RankCandidatesOutput = z.infer<typeof RankCandidatesOutputSchema>;
-
-
-export async function rankCandidates(input: RankCandidatesInput): Promise<RankCandidatesOutput> {
-  return rankCandidatesFlow(input);
+// This schema is based on the structure of your data in form-submissions.json
+export interface Candidate {
+  id: string;
+  name: string;
+  email: string;
+  phone: string;
+  location: string;
+  submitted_at: string;
+  work_availability: string[];
+  annual_salary_expectation?: {
+    'full-time'?: string;
+    'part-time'?: string;
+  };
+  work_experiences: Array<{
+    company: string;
+    roleName: string;
+  }>;
+  education: {
+    highest_level: string;
+    degrees: Array<{
+      degree: string;
+      subject: string;
+      school: string;
+      gpa?: string;
+      startDate: string;
+      endDate: string;
+      originalSchool: string;
+      isTop50: boolean;
+    }>;
+  };
+  skills: string[];
 }
 
-const rankCandidatesPrompt = ai.definePrompt({
-  name: 'rankCandidatesPrompt',
-  input: {schema: RankCandidatesInputSchema},
-  output: {schema: RankCandidatesOutputSchema},
-  prompt: `You are an expert recruiter tasked with ranking candidates based on their qualifications.
-
-  Given the following list of candidates, analyze their experience, skills, and education to assign each a ranking score.
-  The ranking score should be a number between 0 and 100, with higher scores indicating more promising candidates.
-  Consider factors such as relevance of work experience, strength of skills, and quality of education.
-
-  Return the list of candidates with an added "rankingScore" field for each candidate.
-
-  Candidates:
-  {{{JSON.stringify(this)}}}
-`
-});
-
-const rankCandidatesFlow = ai.defineFlow(
-  {
-    name: 'rankCandidatesFlow',
-    inputSchema: RankCandidatesInputSchema,
-    outputSchema: RankCandidatesOutputSchema,
-  },
-  async input => {
-    const {output} = await rankCandidatesPrompt(input);
-    return output!;
-  }
-);
+// The ranked candidate adds a ranking score.
+export type RankedCandidate = Candidate & { rankingScore: number };
