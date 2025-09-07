@@ -17,7 +17,7 @@ const CandidateSchema = z.object({
   location: z.string().describe('Candidate location'),
   submitted_at: z.string().describe('Date and time of submission'),
   work_availability: z.array(z.string()).describe('Work availability (full-time, part-time)'),
-  annual_salary_expectation: z.record(z.string(), z.string()).describe('Annual salary expectation'),
+  annual_salary_expectation: z.object({ 'full-time': z.string().optional() }).optional().describe('Annual salary expectation'),
   work_experiences: z.array(z.object({
     company: z.string(),
     roleName: z.string()
@@ -28,7 +28,7 @@ const CandidateSchema = z.object({
       degree: z.string(),
       subject: z.string(),
       school: z.string(),
-      gpa: z.string(),
+      gpa: z.string().optional(),
       startDate: z.string(),
       endDate: z.string(),
       originalSchool: z.string(),
@@ -68,21 +68,8 @@ const rankCandidatesPrompt = ai.definePrompt({
   Return the list of candidates with an added "rankingScore" field for each candidate.
 
   Candidates:
-  {{#each this}}
-  - Name: {{name}}
-    Email: {{email}}
-    Phone: {{phone}}
-    Location: {{location}}
-    Work Experience:
-      {{#each work_experiences}}
-      - Company: {{company}}, Role: {{roleName}}
-      {{/each}}
-    Education:
-      {{#each education.degrees}}
-      - Degree: {{degree}}, Subject: {{subject}}, School: {{school}}
-      {{/each}}
-    Skills: {{skills}}
-  {{/each}}`
+  {{{JSON.stringify(this)}}}
+`
 });
 
 const rankCandidatesFlow = ai.defineFlow(

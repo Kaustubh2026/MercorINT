@@ -18,6 +18,9 @@ const GenerateHiringRationaleInputSchema = z.object({
       email: z.string().email(),
       phone: z.string(),
       location: z.string(),
+      submitted_at: z.string(),
+      work_availability: z.array(z.string()),
+      annual_salary_expectation: z.object({ 'full-time': z.string().optional() }).optional(),
       work_experiences: z.array(
         z.object({
           company: z.string(),
@@ -31,6 +34,11 @@ const GenerateHiringRationaleInputSchema = z.object({
             degree: z.string(),
             subject: z.string(),
             school: z.string(),
+            gpa: z.string().optional(),
+            startDate: z.string(),
+            endDate: z.string(),
+            originalSchool: z.string(),
+            isTop50: z.boolean(),
           })
         ),
       }),
@@ -58,24 +66,7 @@ const prompt = ai.definePrompt({
   Given the following candidate profiles, generate a summary explaining why these team members were chosen. Emphasize the diversity of the team (location, education, experience, skills) and the skills that each member brings to the table.
 
   Candidate Profiles:
-  {{#each candidateProfiles}}
-  - Name: {{name}}
-    Email: {{email}}
-    Location: {{location}}
-    Work Experience:
-      {{#each work_experiences}}
-      - {{roleName}} at {{company}}
-      {{/each}}
-    Education:
-      Highest Level: {{education.highest_level}}
-      {{#each education.degrees}}
-      - {{degree}} in {{subject}} from {{school}}
-      {{/each}}
-    Skills:
-      {{#each skills}}
-      - {{this}}
-      {{/each}}
-  {{/each}}
+  {{{JSON.stringify(candidateProfiles)}}}
   `,
 });
 
